@@ -1,6 +1,7 @@
 # 👩‍💻 Maria Laura C Bastos
 
-**`Graduanda em Sistemas de Informação`**
+**`Sistemas de Informação`**
+**`Tec. Inteligência Artificial`**
 
 Me chamo Maria Laura Cardoso Bastos, tenho 25 anos e sou natural de Minas Gerais. Atualmente estou cursando Sistemas de Informação na PUC Minas e Tecnologia em Inteligência Artificial na UFLA.
 
